@@ -1,0 +1,504 @@
+/* Channel Page */
+.channel-page-wrapper {
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--bg-primary);
+}
+
+.channel-sidebar {
+    width: 240px;
+    flex-shrink: 0;
+    background-color: var(--bg-primary);
+    border-right: 1px solid var(--border-color);
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sidebar-header {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    text-align: center;
+}
+
+.sidebar-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid var(--border-color);
+    object-fit: cover;
+}
+
+.sidebar-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar-info h2 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.sidebar-info p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.subscriber-badge {
+    font-size: 12px;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.sidebar-subscribe,
+.btn-subscribe,
+.btn-join {
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease,
+        border-color 0.2s ease, box-shadow 0.2s ease;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+}
+
+.sidebar-subscribe {
+    width: 100%;
+    background-color: #ef4444;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 24px;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.18);
+}
+
+.sidebar-subscribe:hover {
+    background-color: #dc2626;
+    transform: translateY(-2px);
+}
+
+.channel-page {
+    flex: 1;
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--bg-primary);
+}
+
+.channel-banner {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+}
+
+.banner-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.channel-header-container {
+    width: 100%;
+    background-color: var(--bg-primary);
+    border-bottom: 1px solid var(--border-color);
+    padding: 0 20px;
+}
+
+.channel-header {
+    max-width: 1920px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 20px 0;
+}
+
+.channel-avatar-container {
+    flex-shrink: 0;
+    position: relative;
+    margin-top: -60px;
+}
+
+.channel-avatar {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 4px solid var(--bg-primary);
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+@media (prefers-color-scheme: dark) {
+    .channel-avatar {
+        border-color: #1a1a1a;
+    }
+}
+
+.channel-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.channel-name-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.channel-name {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+    letter-spacing: -0.5px;
+}
+
+.verify-badge {
+    width: 28px;
+    height: 28px;
+    background-color: #3b82f6;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+}
+
+.verify-badge svg {
+    width: 16px;
+    height: 16px;
+}
+
+.channel-handle,
+.channel-stats,
+.channel-description {
+    color: var(--text-secondary);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+}
+
+.channel-handle {
+    font-size: 14px;
+    margin: 0 0 8px 0;
+}
+
+.channel-stats {
+    font-size: 14px;
+    margin: 0 0 12px 0;
+}
+
+.channel-description {
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.channel-actions {
+    display: flex;
+    gap: 12px;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+.btn-subscribe,
+.btn-join {
+    padding: 10px 24px;
+    border-radius: 24px;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.btn-subscribe {
+    background-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.18);
+}
+
+.btn-subscribe:hover {
+    background-color: #dc2626;
+    transform: translateY(-2px);
+}
+
+.btn-join {
+    background-color: transparent;
+    color: var(--text-primary);
+    border: 2px solid var(--border-color);
+}
+
+.btn-join:hover {
+    background-color: var(--border-color);
+    transform: translateY(-2px);
+}
+
+.sidebar-subscribe.is-subscribed,
+.btn-subscribe.is-subscribed {
+    background-color: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    box-shadow: none;
+}
+
+.sidebar-subscribe.is-subscribed:hover,
+.btn-subscribe.is-subscribed:hover {
+    background-color: rgba(255, 255, 255, 0.04);
+    border-color: var(--text-secondary);
+}
+
+.sidebar-subscribe.is-animating,
+.btn-subscribe.is-animating {
+    animation: subscribe-pop 320ms ease;
+}
+
+@keyframes subscribe-pop {
+    0% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.06);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.channel-tabs {
+    width: 100%;
+    background-color: var(--bg-primary);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.tabs-container {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+}
+
+.tabs-container::-webkit-scrollbar {
+    display: none;
+}
+
+.tab {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 16px 0;
+    cursor: pointer;
+    position: relative;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+}
+
+.tab:hover,
+.tab.active {
+    color: var(--text-primary);
+}
+
+.tab.active::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background-color: #ef4444;
+    border-radius: 3px 3px 0 0;
+}
+
+.channel-content {
+    width: 100%;
+    background-color: var(--bg-primary);
+}
+
+.tab-content {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 16px;
+}
+
+html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--text-secondary) var(--bg-primary);
+}
+
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--text-secondary);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--text-primary);
+}
+
+@media (max-width: 1200px) {
+    .channel-sidebar {
+        width: 200px;
+        padding: 16px;
+    }
+
+    .sidebar-avatar {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+@media (max-width: 900px) {
+    .channel-sidebar {
+        width: 180px;
+    }
+
+    .sidebar-avatar {
+        width: 88px;
+        height: 88px;
+    }
+
+    .sidebar-info h2 {
+        font-size: 14px;
+    }
+
+    .channel-banner {
+        height: 150px;
+    }
+
+    .channel-name {
+        font-size: 24px;
+    }
+
+    .channel-stats {
+        font-size: 13px;
+    }
+
+    .tabs-container {
+        gap: 16px;
+        padding: 0 16px;
+    }
+
+    .tab {
+        font-size: 13px;
+    }
+
+    .channel-actions {
+        gap: 8px;
+    }
+
+    .btn-subscribe,
+    .btn-join {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 600px) {
+    .channel-banner {
+        height: 100px;
+    }
+
+    .channel-avatar {
+        width: 100px;
+        height: 100px;
+    }
+
+    .channel-avatar-container {
+        margin-top: -30px;
+    }
+
+    .channel-header {
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px 0;
+    }
+
+    .channel-name {
+        font-size: 20px;
+    }
+
+    .verify-badge {
+        width: 22px;
+        height: 22px;
+    }
+
+    .verify-badge svg {
+        width: 13px;
+        height: 13px;
+    }
+
+    .channel-handle,
+    .channel-stats,
+    .channel-description {
+        font-size: 12px;
+    }
+
+    .tabs-container {
+        gap: 12px;
+        padding: 0 12px;
+    }
+
+    .tab {
+        font-size: 12px;
+        padding: 12px 0;
+    }
+
+    .tab-content {
+        padding: 32px 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .channel-page-wrapper {
+        display: block;
+    }
+
+    .channel-sidebar {
+        display: none;
+    }
+
+    .channel-page {
+        width: 100%;
+    }
+
+    .channel-header-container {
+        padding: 0 12px;
+    }
+
+    .channel-tabs {
+        top: 0;
+    }
+}
